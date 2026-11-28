@@ -30,3 +30,7 @@ Use only authorized tools and integrations. Remove personal information, credent
 ## Contributing
 
 New resources should include a clear purpose, setup instructions, expected behavior, and applicable safety boundaries. For routines, use a dedicated folder containing `README.md`, `PROMPT.md`, `SCHEDULE.md`, and, where useful, `EXAMPLES.md`.
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
